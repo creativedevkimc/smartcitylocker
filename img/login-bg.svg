@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1F7A72"/>
+      <stop offset="50%" stop-color="#2B9F95"/>
+      <stop offset="100%" stop-color="#48B5AC"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7AD1D5" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#2B9F95" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7AD1D5" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#7AD1D5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+
+  <!-- Geometric shapes - floating circles -->
+  <circle cx="150" cy="120" r="80" fill="#7AD1D5" opacity="0.08"/>
+  <circle cx="1780" cy="180" r="120" fill="#7AD1D5" opacity="0.06"/>
+  <circle cx="350" cy="900" r="100" fill="#7AD1D5" opacity="0.07"/>
+  <circle cx="1600" cy="850" r="70" fill="#7AD1D5" opacity="0.08"/>
+  <circle cx="960" cy="100" r="60" fill="#7AD1D5" opacity="0.06"/>
+  <circle cx="700" cy="950" r="90" fill="#7AD1D5" opacity="0.05"/>
+
+  <!-- Geometric shapes - floating triangles -->
+  <polygon points="300,200 340,130 380,200" fill="#7AD1D5" opacity="0.07"/>
+  <polygon points="1650,300 1690,230 1730,300" fill="#7AD1D5" opacity="0.06"/>
+  <polygon points="100,600 140,530 180,600" fill="#7AD1D5" opacity="0.05"/>
+  <polygon points="1800,700 1840,630 1880,700" fill="#7AD1D5" opacity="0.06"/>
+  <polygon points="500,80 530,30 560,80" fill="#7AD1D5" opacity="0.05"/>
+  <polygon points="1400,950 1440,890 1480,950" fill="#7AD1D5" opacity="0.07"/>
+
+  <!-- Geometric shapes - diamonds -->
+  <rect x="800" y="50" width="50" height="50" rx="4" fill="#7AD1D5" opacity="0.06" transform="rotate(45 825 75)"/>
+  <rect x="1200" y="150" width="40" height="40" rx="3" fill="#7AD1D5" opacity="0.07" transform="rotate(45 1220 170)"/>
+  <rect x="200" y="450" width="35" height="35" rx="3" fill="#7AD1D5" opacity="0.05" transform="rotate(45 217 467)"/>
+  <rect x="1700" y="500" width="45" height="45" rx="3" fill="#7AD1D5" opacity="0.06" transform="rotate(45 1722 522)"/>
+
+  <!-- Hexagon shapes -->
+  <polygon points="650,180 680,160 710,180 710,210 680,230 650,210" fill="none" stroke="#7AD1D5" stroke-width="1.5" opacity="0.1"/>
+  <polygon points="1100,100 1130,80 1160,100 1160,130 1130,150 1100,130" fill="none" stroke="#7AD1D5" stroke-width="1.5" opacity="0.08"/>
+  <polygon points="400,750 430,730 460,750 460,780 430,800 400,780" fill="none" stroke="#7AD1D5" stroke-width="1.5" opacity="0.07"/>
+
+  <!-- Subtle dot grid -->
+  <g fill="#7AD1D5" opacity="0.06">
+    <circle cx="60" cy="60" r="2"/><circle cx="180" cy="60" r="2"/><circle cx="300" cy="60" r="2"/><circle cx="420" cy="60" r="2"/><circle cx="540" cy="60" r="2"/><circle cx="660" cy="60" r="2"/><circle cx="780" cy="60" r="2"/><circle cx="900" cy="60" r="2"/><circle cx="1020" cy="60" r="2"/><circle cx="1140" cy="60" r="2"/><circle cx="1260" cy="60" r="2"/><circle cx="1380" cy="60" r="2"/><circle cx="1500" cy="60" r="2"/><circle cx="1620" cy="60" r="2"/><circle cx="1740" cy="60" r="2"/><circle cx="1860" cy="60" r="2"/>
+    <circle cx="60" cy="180" r="2"/><circle cx="180" cy="180" r="2"/><circle cx="300" cy="180" r="2"/><circle cx="420" cy="180" r="2"/><circle cx="540" cy="180" r="2"/><circle cx="660" cy="180" r="2"/><circle cx="780" cy="180" r="2"/><circle cx="900" cy="180" r="2"/><circle cx="1020" cy="180" r="2"/><circle cx="1140" cy="180" r="2"/><circle cx="1260" cy="180" r="2"/><circle cx="1380" cy="180" r="2"/><circle cx="1500" cy="180" r="2"/><circle cx="1620" cy="180" r="2"/><circle cx="1740" cy="180" r="2"/><circle cx="1860" cy="180" r="2"/>
+    <circle cx="60" cy="300" r="2"/><circle cx="180" cy="300" r="2"/><circle cx="300" cy="300" r="2"/><circle cx="420" cy="300" r="2"/><circle cx="540" cy="300" r="2"/><circle cx="660" cy="300" r="2"/><circle cx="780" cy="300" r="2"/><circle cx="900" cy="300" r="2"/><circle cx="1020" cy="300" r="2"/><circle cx="1140" cy="300" r="2"/><circle cx="1260" cy="300" r="2"/><circle cx="1380" cy="300" r="2"/><circle cx="1500" cy="300" r="2"/><circle cx="1620" cy="300" r="2"/><circle cx="1740" cy="300" r="2"/><circle cx="1860" cy="300" r="2"/>
+    <circle cx="60" cy="420" r="2"/><circle cx="180" cy="420" r="2"/><circle cx="300" cy="420" r="2"/><circle cx="420" cy="420" r="2"/><circle cx="540" cy="420" r="2"/><circle cx="660" cy="420" r="2"/><circle cx="780" cy="420" r="2"/><circle cx="900" cy="420" r="2"/><circle cx="1020" cy="420" r="2"/><circle cx="1140" cy="420" r="2"/><circle cx="1260" cy="420" r="2"/><circle cx="1380" cy="420" r="2"/><circle cx="1500" cy="420" r="2"/><circle cx="1620" cy="420" r="2"/><circle cx="1740" cy="420" r="2"/><circle cx="1860" cy="420" r="2"/>
+    <circle cx="60" cy="540" r="2"/><circle cx="180" cy="540" r="2"/><circle cx="300" cy="540" r="2"/><circle cx="420" cy="540" r="2"/><circle cx="540" cy="540" r="2"/><circle cx="660" cy="540" r="2"/><circle cx="780" cy="540" r="2"/><circle cx="900" cy="540" r="2"/><circle cx="1020" cy="540" r="2"/><circle cx="1140" cy="540" r="2"/><circle cx="1260" cy="540" r="2"/><circle cx="1380" cy="540" r="2"/><circle cx="1500" cy="540" r="2"/><circle cx="1620" cy="540" r="2"/><circle cx="1740" cy="540" r="2"/><circle cx="1860" cy="540" r="2"/>
+    <circle cx="60" cy="660" r="2"/><circle cx="180" cy="660" r="2"/><circle cx="300" cy="660" r="2"/><circle cx="420" cy="660" r="2"/><circle cx="540" cy="660" r="2"/><circle cx="660" cy="660" r="2"/><circle cx="780" cy="660" r="2"/><circle cx="900" cy="660" r="2"/><circle cx="1020" cy="660" r="2"/><circle cx="1140" cy="660" r="2"/><circle cx="1260" cy="660" r="2"/><circle cx="1380" cy="660" r="2"/><circle cx="1500" cy="660" r="2"/><circle cx="1620" cy="660" r="2"/><circle cx="1740" cy="660" r="2"/><circle cx="1860" cy="660" r="2"/>
+  </g>
+
+  <!-- Cityscape at bottom -->
+  <g fill="#1F7A72" opacity="0.5">
+    <rect x="30" y="730" width="90" height="350" rx="3"/>
+    <rect x="130" y="790" width="65" height="290" rx="3"/>
+    <rect x="205" y="690" width="100" height="390" rx="3"/>
+    <rect x="315" y="810" width="55" height="270" rx="3"/>
+    <rect x="380" y="750" width="75" height="330" rx="3"/>
+    <rect x="465" y="820" width="60" height="260" rx="3"/>
+    <rect x="535" y="780" width="50" height="300" rx="3"/>
+    <rect x="1350" y="800" width="60" height="280" rx="3"/>
+    <rect x="1420" y="770" width="75" height="310" rx="3"/>
+    <rect x="1505" y="710" width="95" height="370" rx="3"/>
+    <rect x="1610" y="790" width="65" height="290" rx="3"/>
+    <rect x="1685" y="740" width="80" height="340" rx="3"/>
+    <rect x="1775" y="800" width="100" height="280" rx="3"/>
+  </g>
+
+  <!-- Window lights -->
+  <g fill="#7AD1D5" opacity="0.2">
+    <rect x="50" y="750" width="10" height="10" rx="2"/><rect x="70" y="750" width="10" height="10" rx="2"/><rect x="90" y="750" width="10" height="10" rx="2"/>
+    <rect x="50" y="775" width="10" height="10" rx="2"/><rect x="70" y="775" width="10" height="10" rx="2"/><rect x="90" y="775" width="10" height="10" rx="2"/>
+    <rect x="50" y="800" width="10" height="10" rx="2"/><rect x="70" y="800" width="10" height="10" rx="2"/><rect x="90" y="800" width="10" height="10" rx="2"/>
+    <rect x="225" y="710" width="10" height="10" rx="2"/><rect x="250" y="710" width="10" height="10" rx="2"/><rect x="275" y="710" width="10" height="10" rx="2"/>
+    <rect x="225" y="735" width="10" height="10" rx="2"/><rect x="250" y="735" width="10" height="10" rx="2"/><rect x="275" y="735" width="10" height="10" rx="2"/>
+    <rect x="225" y="760" width="10" height="10" rx="2"/><rect x="250" y="760" width="10" height="10" rx="2"/><rect x="275" y="760" width="10" height="10" rx="2"/>
+    <rect x="225" y="785" width="10" height="10" rx="2"/><rect x="250" y="785" width="10" height="10" rx="2"/><rect x="275" y="785" width="10" height="10" rx="2"/>
+    <rect x="1525" y="730" width="10" height="10" rx="2"/><rect x="1550" y="730" width="10" height="10" rx="2"/><rect x="1575" y="730" width="10" height="10" rx="2"/>
+    <rect x="1525" y="755" width="10" height="10" rx="2"/><rect x="1550" y="755" width="10" height="10" rx="2"/><rect x="1575" y="755" width="10" height="10" rx="2"/>
+    <rect x="1525" y="780" width="10" height="10" rx="2"/><rect x="1550" y="780" width="10" height="10" rx="2"/><rect x="1575" y="780" width="10" height="10" rx="2"/>
+    <rect x="1705" y="760" width="10" height="10" rx="2"/><rect x="1730" y="760" width="10" height="10" rx="2"/>
+    <rect x="1705" y="785" width="10" height="10" rx="2"/><rect x="1730" y="785" width="10" height="10" rx="2"/>
+    <rect x="1705" y="810" width="10" height="10" rx="2"/><rect x="1730" y="810" width="10" height="10" rx="2"/>
+  </g>
+
+  <!-- Transit rail -->
+  <g stroke="#7AD1D5" stroke-width="2.5" opacity="0.15">
+    <line x1="0" y1="660" x2="1920" y2="660"/>
+    <line x1="0" y1="666" x2="1920" y2="666"/>
+  </g>
+  <!-- Station platforms -->
+  <g fill="#7AD1D5" opacity="0.1">
+    <rect x="250" y="650" width="80" height="20" rx="3"/>
+    <rect x="1550" y="650" width="80" height="20" rx="3"/>
+  </g>
+  <!-- Train -->
+  <g fill="#7AD1D5" opacity="0.12">
+    <rect x="700" y="645" width="200" height="28" rx="8"/>
+    <rect x="910" y="645" width="140" height="28" rx="8"/>
+    <circle cx="735" cy="676" r="5"/><circle cx="865" cy="676" r="5"/>
+    <circle cx="945" cy="676" r="5"/><circle cx="1020" cy="676" r="5"/>
+  </g>
+
+  <!-- Wifi signals (smart connectivity) -->
+  <g fill="none" stroke="#7AD1D5" stroke-width="2" opacity="0.1">
+    <path d="M170,260 Q180,245 190,260"/><path d="M163,265 Q180,240 197,265"/><path d="M156,270 Q180,235 204,270"/>
+    <circle cx="180" cy="268" r="3" fill="#7AD1D5"/>
+    <path d="M1720,300 Q1730,285 1740,300"/><path d="M1713,305 Q1730,280 1747,305"/><path d="M1706,310 Q1730,275 1754,310"/>
+    <circle cx="1730" cy="308" r="3" fill="#7AD1D5"/>
+    <path d="M950,220 Q960,205 970,220"/><path d="M943,225 Q960,200 977,225"/><path d="M936,230 Q960,195 984,230"/>
+    <circle cx="960" cy="228" r="3" fill="#7AD1D5"/>
+  </g>
+
+  <!-- Locker bank (left) -->
+  <g opacity="0.1">
+    <rect x="80" y="350" width="60" height="75" rx="6" stroke="#7AD1D5" stroke-width="1" fill="none"/>
+    <rect x="150" y="350" width="60" height="75" rx="6" stroke="#7AD1D5" stroke-width="1" fill="none"/>
+    <rect x="220" y="350" width="60" height="75" rx="6" stroke="#7AD1D5" stroke-width="1" fill="none"/>
+    <rect x="80" y="435" width="60" height="75" rx="6" stroke="#7AD1D5" stroke-width="1" fill="none"/>
+    <rect x="150" y="435" width="60" height="75" rx="6" stroke="#7AD1D5" stroke-width="1" fill="none"/>
+    <rect x="220" y="435" width="60" height="75" rx="6" stroke="#7AD1D5" stroke-width="1" fill="none"/>
+    <circle cx="110" cy="390" r="7" fill="none" stroke="#7AD1D5" stroke-width="1.5"/>
+    <circle cx="180" cy="390" r="7" fill="none" stroke="#7AD1D5" stroke-width="1.5"/>
+    <circle cx="250" cy="390" r="7" fill="none" stroke="#7AD1D5" stroke-width="1.5"/>
+  </g>
+
+  <!-- Locker bank (right) -->
+  <g opacity="0.1">
+    <rect x="1640" y="300" width="60" height="75" rx="6" stroke="#7AD1D5" stroke-width="1" fill="none"/>
+    <rect x="1710" y="300" width="60" height="75" rx="6" stroke="#7AD1D5" stroke-width="1" fill="none"/>
+    <rect x="1780" y="300" width="60" height="75" rx="6" stroke="#7AD1D5" stroke-width="1" fill="none"/>
+    <rect x="1640" y="385" width="60" height="75" rx="6" stroke="#7AD1D5" stroke-width="1" fill="none"/>
+    <rect x="1710" y="385" width="60" height="75" rx="6" stroke="#7AD1D5" stroke-width="1" fill="none"/>
+    <rect x="1780" y="385" width="60" height="75" rx="6" stroke="#7AD1D5" stroke-width="1" fill="none"/>
+  </g>
+
+  <!-- Floating line accents -->
+  <g stroke="#7AD1D5" stroke-width="1.5" opacity="0.08">
+    <line x1="50" y1="200" x2="250" y2="180"/>
+    <line x1="1650" y1="150" x2="1870" y2="120"/>
+    <line x1="100" y1="700" x2="300" y2="680"/>
+    <line x1="1600" y1="600" x2="1800" y2="580"/>
+  </g>
+
+  <!-- Network connection nodes -->
+  <g fill="#7AD1D5" opacity="0.12">
+    <circle cx="500" cy="300" r="5"/><circle cx="750" cy="250" r="4"/>
+    <circle cx="960" cy="350" r="6"/><circle cx="1150" cy="230" r="4"/>
+    <circle cx="1350" cy="320" r="5"/><circle cx="1500" cy="270" r="4"/>
+    <circle cx="400" cy="480" r="4"/><circle cx="1600" cy="550" r="4"/>
+  </g>
+  <g stroke="#7AD1D5" stroke-width="1" opacity="0.07">
+    <line x1="500" y1="300" x2="750" y2="250"/>
+    <line x1="750" y1="250" x2="960" y2="350"/>
+    <line x1="960" y1="350" x2="1150" y2="230"/>
+    <line x1="1150" y1="230" x2="1350" y2="320"/>
+    <line x1="1350" y1="320" x2="1500" y2="270"/>
+    <line x1="400" y1="480" x2="500" y2="300"/>
+    <line x1="1500" y1="270" x2="1600" y2="550"/>
+  </g>
+
+  <!-- Accent glows -->
+  <circle cx="960" cy="540" r="450" fill="url(#glow)"/>
+  <circle cx="150" cy="900" r="250" fill="#7AD1D5" opacity="0.04"/>
+  <circle cx="1750" cy="150" r="300" fill="#7AD1D5" opacity="0.05"/>
+  <circle cx="960" cy="200" r="150" fill="url(#sky)"/>
+
+  <!-- Concentric circle accents -->
+  <circle cx="1800" cy="900" r="60" fill="none" stroke="#7AD1D5" stroke-width="1" opacity="0.06"/>
+  <circle cx="1800" cy="900" r="90" fill="none" stroke="#7AD1D5" stroke-width="1" opacity="0.04"/>
+  <circle cx="1800" cy="900" r="120" fill="none" stroke="#7AD1D5" stroke-width="1" opacity="0.03"/>
+  <circle cx="120" cy="150" r="50" fill="none" stroke="#7AD1D5" stroke-width="1" opacity="0.06"/>
+  <circle cx="120" cy="150" r="80" fill="none" stroke="#7AD1D5" stroke-width="1" opacity="0.04"/>
+
+  <!-- Cross/plus shapes -->
+  <g stroke="#7AD1D5" stroke-width="2" opacity="0.06">
+    <line x1="1300" y1="80" x2="1300" y2="110"/><line x1="1285" y1="95" x2="1315" y2="95"/>
+    <line x1="600" y1="900" x2="600" y2="930"/><line x1="585" y1="915" x2="615" y2="915"/>
+    <line x1="1500" y1="800" x2="1500" y2="830"/><line x1="1485" y1="815" x2="1515" y2="815"/>
+    <line x1="250" y1="550" x2="250" y2="580"/><line x1="235" y1="565" x2="265" y2="565"/>
+  </g>
+</svg>
+
